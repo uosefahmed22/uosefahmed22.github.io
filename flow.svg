@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="64" viewBox="0 0 390 64">
+  <style>
+    .flow {stroke-dasharray: 18 134; animation: run 3s linear infinite}
+    @keyframes run {to {stroke-dashoffset: -304}}
+    @media(prefers-reduced-motion:reduce){.flow{animation:none}}
+  </style>
+  <path d="M40 32H350" stroke="#bed1fb" stroke-width="3"/>
+  <path class="flow" d="M40 32H350" stroke="#0a5cf4" stroke-width="4"/>
+  <g stroke="#152044" stroke-width="1.5">
+    <rect x="2" y="7" width="80" height="50" rx="9" fill="#ffedab"/>
+    <rect x="155" y="7" width="80" height="50" rx="9" fill="#c6efda"/>
+    <rect x="308" y="7" width="80" height="50" rx="9" fill="#ffd5e3"/>
+  </g>
+  <g fill="#101938" font-family="Consolas,monospace" font-weight="bold" font-size="21" text-anchor="middle">
+    <text x="42" y="39">{ }</text><text x="195" y="39">API</text><text x="348" y="39">SQL</text>
+  </g>
+</svg>
